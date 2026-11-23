@@ -9,7 +9,7 @@ from sklearn.preprocessing import StandardScaler
 
 SEED = 42
 TARGET = "is_churn_risk"
-CSV = "data/sim_telecom_plans.csv"
+CSV = "data/sim_telecom_plans.csv.gz"
 
 ID_COLS = ["customer_id", "first_name", "last_name", "pincode"]
 NUM_COLS = [
