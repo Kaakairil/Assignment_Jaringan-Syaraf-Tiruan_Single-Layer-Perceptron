@@ -1,3 +1,4 @@
 __pycache__/
 docs/chat_session.md
 *.pyc
+data/sim_telecom_plans.csv
